@@ -2011,3 +2011,78 @@ html[data-theme="dark"] .latest-info p a:hover {
     border-color: var(--green);
 }
 
+
+/* =========================================================
+36. LOGO NA ÚVODNEJ STRÁNKE (vedľa nadpisu nad carouselom)
+========================================================= */
+
+.homepage-heading--logo {
+    justify-content: flex-start;
+    gap: 32px;
+}
+
+.homepage-logo {
+    flex-shrink: 0;
+    margin: 0;
+    line-height: 0;
+}
+
+.homepage-logo img {
+    display: block;
+    width: clamp(160px, 20vw, 250px);
+    height: auto;
+    transition: transform .25s ease;
+}
+
+.homepage-logo img:hover {
+    transform: scale(1.03);
+}
+
+.homepage-heading-text {
+    min-width: 0;
+}
+
+.homepage-heading-text h2 {
+    margin: 6px 0 4px;
+    font-weight: 800;
+}
+
+.homepage-heading-text p {
+    margin: 0;
+    color: var(--secondary);
+}
+
+/* V nočnom režime jemný svetlý obrys, aby tmavé časti loga nesplývali s pozadím */
+html[data-theme="dark"] .homepage-logo img {
+    filter: drop-shadow(0 0 1px rgba(255, 255, 255, .45));
+}
+
+.homepage-heading-text .homepage-label {
+    white-space: nowrap;
+}
+
+/* Tablet a mobil: logo nad textom */
+@media (max-width: 767.98px) {
+    .homepage-heading--logo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .homepage-logo img {
+        width: clamp(150px, 40vw, 220px);
+    }
+}
+
+@media (max-width: 576px) {
+
+    .homepage-heading-text h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .homepage-logo img:hover {
+        transform: none;
+    }
+}
