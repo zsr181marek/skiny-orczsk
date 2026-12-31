@@ -2099,3 +2099,19 @@ Bootstrap ich farbí natvrdo tmavošedo, preto ich prispôsobíme téme.
 html[data-theme="dark"] .auth-container .form-text {
     color: var(--text);
 }
+
+/* =========================================================
+38. TOPLIST POČÍTADLO V PÄTIČKE
+========================================================= */
+
+.footer-toplist {
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+.footer-toplist a,
+.footer-toplist img {
+    display: block;
+    line-height: 0;
+}
