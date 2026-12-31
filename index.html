@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="sk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Skiny OR CZSK</title>
+        <meta name="description" content="Skiny OR CZSK – skiny, modely, kabíny, zvuky a aktivity pre železničný simulátor Open Rails CZSK.">
+        <meta property="og:title" content="Skiny OR CZSK">
+        <meta property="og:description" content="Skiny OR CZSK – skiny, modely, kabíny, zvuky a aktivity pre železničný simulátor Open Rails CZSK.">
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="css/style.css?v=20261231">
+        <link rel="stylesheet" href="css/reviews.css">
+    </head>
+    <body>
+
+
+
+        <!-- NAVIGÁCIA -->
+        <nav class="navbar fixed-top bg-dark navbar-dark">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNavbar">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title">Menu</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Zavrieť">
+                        </button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="index.html">DOMOV</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="motorove-rusne.html">MOTOROVÉ RUŠNE</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="elektricke-rusne.html">ELEKTRICKÉ RUŠNE</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="motorove-vozne.html">MOTOROVÉ VOZNE</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="vozne.html">VOZNE</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="kabiny-zvuky.html">KABÍNY A ZVUKY</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="aktivity.html">AKTIVITY</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="pridat-mod.html">PRIDAŤ MOD</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link mx-lg-2" href="prihlasenie.html">PRIHLÁSENIE</a>
+                            </li>
+                            <li class="nav-item d-flex align-items-center ms-lg-2 mt-2 mt-lg-0">
+                                <button type="button" id="themeToggle" class="tema-prepinac" role="switch" aria-checked="false" aria-label="Nočný režim" title="Deň / noc">
+                                    <span class="tema-prepinac__stopa" aria-hidden="true">
+                                        <span class="tema-prepinac__gulicka"></span>
+                                    <span class="tema-prepinac__ikona tema-prepinac__ikona--den">☀</span>
+                                    <span class="tema-prepinac__ikona tema-prepinac__ikona--noc">☾</span>
+                                    </span>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+
+
+        <!-- HLAVNÝ CAROUSEL -->
+        <section class="container homepage-new">
+            <div class="homepage-heading homepage-heading--logo">
+                <h1 class="homepage-logo">
+                    <img src="img/logo.svg" alt="Skiny OR CZSK" width="250" height="150">
+                </h1>
+                <div class="homepage-heading-text">
+                    <span class="homepage-label">NAJNOVŠIE PRÍSPEVKY</span>
+                    <h2>Novinky v katalógu</h2>
+                    <p>Najnovšie skiny, modely a kabiny pre Open Rails CZSK.</p>
+                </div>
+            </div>
+
+
+            <div id="latestCarousel" class="carousel slide latest-carousel" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="hover" data-bs-touch="true">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#latestCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Položka 1"></button>
+                    <button type="button" data-bs-target="#latestCarousel" data-bs-slide-to="1" aria-label="Položka 2"></button>
+                    <button type="button" data-bs-target="#latestCarousel" data-bs-slide-to="2" aria-label="Položka 3"></button>
+                    <button type="button" data-bs-target="#latestCarousel" data-bs-slide-to="3" aria-label="Položka 4"></button>
+                    <button type="button" data-bs-target="#latestCarousel" data-bs-slide-to="4" aria-label="Položka 5"></button>
+                </div>
+
+
+                <div class="carousel-inner">
+
+                    <!-- 5. ZSSK 813.014 -->
+                    <div class="carousel-item active">
+                        <div class="latest-slide" data-category="motorove-vozne.html">
+                            <div class="latest-image">
+                                <img src="img/813_014.jpg" alt="ZSSK 813.014">
+                            </div>
+                            <div class="latest-info">
+                                <div class="latest-meta">
+                                    <span class="type-badge badge-skin">Skin</span>
+                                    <span class="latest-date">18.11.2026</span>
+                                </div>
+                                <h3>ZSSK 813.014</h3>
+                                <p>Skin motorovej jednotky 813.014 a 913.014 pre OpenRails CZSK.</p>
+                                <a href="https://mega.nz/file/sfR3GaJK#O1RsG2zoMtatqte0kpoGNl1ovFif8P67hPvgRhdBk5U" class="latest-button" target="_blank" rel="noopener noreferrer"><i class="bi bi-download"></i>Stiahnuť skin</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- 1. ZSSK 162.008 -->
+
+                    <div class="carousel-item">
+                        <div class="latest-slide" data-category="elektricke-rusne.html">
+                            <div class="latest-image">
+                                <img src="img/162_008.jpg" alt="ZSSK 162.008">
+                            </div>
+                            <div class="latest-info">
+                                <div class="latest-meta">
+                                    <span class="type-badge badge-skin">Skin</span>
+                                    <span class="latest-date">15.11.2026</span>
+                                </div>
+                                <h3>ZSSK 162.008</h3>
+                                <p>Skin elektrického rušňa 162.008 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack X6X OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                                <a href="https://mega.nz/file/oW5gSTYB#dtVh8In9LNKZSbNC5LQfexwHE8xaKMyYhid8_CBbVXw" class="latest-button" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-download"></i>
+                                    Stiahnuť skin
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- 2. ZSSK 162.004 -->
+                    <div class="carousel-item">
+                        <div class="latest-slide" data-category="elektricke-rusne.html">
+                            <div class="latest-image">
+                                <img src="img/162_004.jpg" alt="ZSSK 162.004">
+                            </div>
+                            <div class="latest-info">
+                                <div class="latest-meta">
+                                    <span class="type-badge badge-skin">Skin</span>
+                                    <span class="latest-date">15.11.2026</span>
+                                </div>
+                                <h3>ZSSK 162.004</h3>
+                                <p>Skin elektrického rušňa 162.004 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack X6X OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                                <a href="https://mega.nz/file/8DA33boA#wX9DPYCCBctNNiRnHK6I7sAcyz3kJPWoGau4TlfRFOM" class="latest-button" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-download"></i>
+                                    Stiahnuť skin
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- 3. JKS 740.659 -->
+                    <div class="carousel-item">
+                        <div class="latest-slide" data-category="motorove-rusne.html">
+                            <div class="latest-image">
+                                <img src="img/740_659.jpg" alt="JKS 740.659">
+                            </div>
+                            <div class="latest-info">
+                                <div class="latest-meta">
+                                    <span class="type-badge badge-model">Model</span>
+                                    <span class="latest-date">23.10.2026</span>
+                                </div>
+                                <h3>JKS 740.659</h3>
+                                <p>Upravený pôvodný model 74x pre lokomotívu 740.659. Je nutné mať stiahnutý pôvodný pack Diesel OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                                <a href="https://mega.nz/file/BKAQzBZQ#HF14gnSggpPZDWGhw6x1ubEET6zELgOESPIYP2zA1zA" class="latest-button" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-download"></i>
+                                    Stiahnuť model
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- 4. Kabína 740.659 -->
+                    <div class="carousel-item">
+                        <div class="latest-slide" data-category="kabiny-zvuky.html">
+                            <div class="latest-image">
+                                <img src="img/740659_z_cab1.png" alt="Kabína pre 740.659">
+                            </div>
+                            <div class="latest-info">
+                                <div class="latest-meta">
+                                    <span class="type-badge badge-cabin">Kabína</span>
+                                    <span class="latest-date">23.10.2026</span>
+                                </div>
+                                <h3>Kabína pre 740.659</h3>
+                                <p>Upravená kabína pre lokomotívu 740.659. Je nutné mať stiahnutý pôvodný pack Diesel OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                                <a href="https://mega.nz/file/MCQkXKyI#_qmPAfAUYx13bj70ObbkD1o5-_kCPvxqQEpqZI2GmNw" class="latest-button" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-download"></i>
+                                    Stiahnuť kabínu
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#latestCarousel" data-bs-slide="prev" aria-label="Predchádzajúca položka">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#latestCarousel" data-bs-slide="next" aria-label="Nasledujúca položka">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+
+        <!-- ĎALŠÍCH 12 POLOŽIEK -->
+        <section class="container homepage-more" data-catalog-category="home">
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+
+               
+            <!-- 13. ZSSKC 751.037 -->
+            <div class="col">
+                <div class="skin-card" data-category="motorove-rusne.html">
+                    <div class="skin-img-wrap">
+                        <img src="img/751_037.jpg" alt="ZSSKC 751.037" loading="lazy">
+                        <span class="type-badge badge-skin">Skin</span>
+                    </div>
+
+                    <div class="card-body">
+                        <p class="skin-name">ZSSKC 751.037</p>
+                        <p class="skin-desc">Skin motorového rušňa 751.037 v dvoch variantoch pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack 751 OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                        <a href="https://mega.nz/file/JfQRHBjS#INBrQEjjg4_9ffofSNEUgHSwsidS2KwziyXWkmAnp7g"
+                        class="btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                            Stiahnuť
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+                <!-- 6. ZSSKC 742.021 -->
+                <div class="col">
+                    <div class="skin-card" data-category="motorove-rusne.html">
+                        <div class="skin-img-wrap">
+                            <img src="img/742_021.jpg" alt="ZSSKC 742.021" loading="lazy">
+                            <span class="type-badge badge-skin">Skin</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="skin-name">ZSSKC 742.021</p>
+                            <p class="skin-desc">Skin motorového rušňa 742.021 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack Diesel OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                            <a href="https://mega.nz/file/4Lg3RJZQ#pdUhf3HuMSqR75xTR7Pl26zI_egwHxh1EE0mDKLnCdE" class="btn" target="_blank" rel="noopener noreferrer">Stiahnuť</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 7. ZSSKC 751.128 -->
+                <div class="col">
+                    <div class="skin-card" data-category="motorove-rusne.html">
+                        <div class="skin-img-wrap">
+                            <img src="img/751_128.jpg" alt="ZSSKC 751.128" loading="lazy">
+                            <span class="type-badge badge-skin">Skin</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="skin-name">ZSSKC 751.128</p>
+                            <p class="skin-desc">Skin motorového rušňa 751.128 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack 751 OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                            <a href="https://mega.nz/file/0HRwnRga#RG4vEpk5XpMJ7deE0KYOj7oJr35Kd4JLIaGXxfys4wY" class="btn" target="_blank" rel="noopener noreferrer">Stiahnuť</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 8. ZSSKC 752.041 -->
+                <div class="col">
+                    <div class="skin-card" data-category="motorove-rusne.html">
+                        <div class="skin-img-wrap">
+                            <img src="img/752_041.jpg" alt="ZSSKC 752.041" loading="lazy">
+                            <span class="type-badge badge-skin">Skin</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="skin-name">ZSSKC 752.041</p>
+                            <p class="skin-desc">Skin motorového rušňa 752.041 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack 751 OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                            <a href="https://mega.nz/file/xSpFFR5L#54feklluTe68h82QwzmUNWXrbL7lt92TiecnEPuTd7s" class="btn" target="_blank" rel="noopener noreferrer">Stiahnuť</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 9. ZSSKC 742.037 -->
+                <div class="col">
+                    <div class="skin-card" data-category="motorove-rusne.html">
+                        <div class="skin-img-wrap">
+                            <img src="img/742_037.jpg" alt="ZSSKC 742.037" loading="lazy">
+                            <span class="type-badge badge-skin">Skin</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="skin-name">ZSSKC 742.037</p>
+                            <p class="skin-desc">Skin motorového rušňa 742.037 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack Diesel OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                            <a href="https://mega.nz/file/MHQxwCrI#YKxGC4nVMdu4g4Kp8uIbW4_lcduIzKj2s8vCzoFr8YI" class="btn" target="_blank" rel="noopener noreferrer">Stiahnuť</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 11. ZSSKC 752.043 -->
+                <div class="col">
+                    <div class="skin-card" data-category="motorove-rusne.html">
+                        <div class="skin-img-wrap">
+                            <img src="img/752_043.jpg" alt="ZSSKC 752.043" loading="lazy">
+                            <span class="type-badge badge-skin">Skin</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="skin-name">ZSSKC 752.043</p>
+                            <p class="skin-desc">Skin motorového rušňa 752.043 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack 751 OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                            <a href="https://mega.nz/file/sTJyhAgT#0Q26cJRY1K9FNxZBgZhxCT-osch8G0HPvDG3U_yOAqo" class="btn" target="_blank" rel="noopener noreferrer">Stiahnuť</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 15. ZSSKC 751.035 -->
+                <div class="col">
+                    <div class="skin-card" data-category="motorove-rusne.html">
+                        <div class="skin-img-wrap">
+                            <img src="img/751_035.jpg" alt="ZSSKC 751.035" loading="lazy">
+                            <span class="type-badge badge-skin">Skin</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="skin-name">ZSSKC 751.035</p>
+                            <p class="skin-desc">Skin motorového rušňa 751.035 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack 751 OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                            <a href="https://mega.nz/file/0GhBiQAK#EgEg8hX3RfFflF0PI7U3ABtt-lxFb5twPwvOhvWsX1g" class="btn" target="_blank" rel="noopener noreferrer">Stiahnuť</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- 16. ZSSKC 751.062 -->
+                <div class="col">
+                    <div class="skin-card" data-category="motorove-rusne.html">
+                        <div class="skin-img-wrap">
+                            <img src="img/751_062.jpg" alt="ZSSKC 751.062" loading="lazy">
+                            <span class="type-badge badge-skin">Skin</span>
+                        </div>
+                        <div class="card-body">
+                            <p class="skin-name">ZSSKC 751.062</p>
+                            <p class="skin-desc">Skin motorového rušňa 751.062 pre OpenRails CZSK. Je nutné mať stiahnutý pôvodný pack 751 OR CZ/SK, ktorý nájdete na <a href="https://or-czsk.cz/" target="_blank" rel="noopener noreferrer">or-czsk.cz</a>.</p>
+                            <a href="https://mega.nz/file/MW5AXRTK#EUPvq2EFvyiRSgMJW86kR6mk4UC5sW-FOrVxcJg9fss" class="btn" target="_blank" rel="noopener noreferrer">
+                                Stiahnuť
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>Skiny OR CZSK</h3>
+                    <p>
+                        Katalóg modifikácií a doplnkov pre železničný simulátor Open Rails CZSK.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>V prípade otázok alebo návrhov nás môžete kontaktovať:</p>
+                    <div class="footer-contact">
+                        <a href="mailto:zsr181marek@gmail.com" class="footer-contact-link">
+                            <span class="footer-icon email-icon">
+                                <i class="bi bi-envelope-fill"></i>
+                            </span>
+                            <span class="footer-contact-text">
+                                <strong>E-mail</strong>
+                                <small>zsr181marek@gmail.com</small>
+                            </span>
+                            <i class="bi bi-arrow-up-right footer-arrow"></i>
+                        </a>
+                        <a href="https://www.instagram.com/zsr181marek/" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                            <span class="footer-icon instagram-icon">
+                                <i class="bi bi-instagram"></i>
+                            </span>
+                            <span class="footer-contact-text">
+                                <strong>Instagram</strong>
+                                <small>@zsr181marek</small>
+                            </span>
+                            <i class="bi bi-arrow-up-right footer-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Autorské práva</h4>
+                    <p>
+                        Všetky zverejnené skiny, modely, textúry a ostatné materiály patria ich príslušným autorom.
+                        Rešpektujte ich autorské práva a podmienky ďalšieho používania.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 zsr181marek – Skiny OR CZSK. Všetky práva vyhradené.</p>
+            </div>
+        </footer>
+
+        <!-- JAVASCRIPT -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="js/supabase-client.js"></script>
+        <script src="js/auth-status.js"></script>
+        <script src="js/reviews.js"></script>
+        <script src="js/catalog-mods.js"></script>
+        <script src="js/card-viewer.js"></script>
+        <script src="js/theme.js"></script>
+    </body>
+</html>
